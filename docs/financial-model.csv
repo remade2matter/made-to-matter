@@ -1,0 +1,8 @@
+year,revenue_gbp,gross_margin_pct,gross_profit_gbp,operating_costs_gbp,ebitda_gbp,scenario,note
+1,85000,45,38250,98250,-60000,base,Illustrative pilot only - not a forecast
+2,210000,50,105000,130000,-25000,base,Illustrative only - not a forecast
+3,480000,55,264000,229000,35000,base,Illustrative only - not a forecast
+4,850000,57,484500,364500,120000,base,Illustrative only - not a forecast
+5,1400000,58,812000,552000,260000,base,Illustrative only - not a forecast
+5,650000,,,,20000,downside,Illustrative only - not a forecast
+5,2200000,,,,520000,upside,Illustrative only - not a forecast
