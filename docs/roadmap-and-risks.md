@@ -30,7 +30,7 @@ Working draft, December 2026.
 - Test repeat school contracts and wholesale demand.
 - Decide whether revenue and catalogue justify IP Ltd and the Child Future Trust share class.
 - Independent valuation before any trust share subscription or settlement.
-- Replace illustrative projections with pilot actuals.
+- Price the cost map from pilot actuals before writing any financial prospectus.
 
 ### Month 24 onwards — scale only through the gate
 
@@ -51,7 +51,7 @@ Working draft, December 2026.
 | Trust costs eat small balances | Introduce trust at scale; cap and publish total expense ratio |
 | Founder or manager capture | Independent boards, benchmarking, conflicts register, fairness audit |
 | Inventory losses | Stage gates, pre-orders where possible, capped stock, no child clawback |
-| Reputational harm from overclaiming | Label projections illustrative; promise process and accounting, never returns |
+| Reputational harm from overclaiming | No invented income figures; promise process and accounting, never returns |
 
 ## Professional opinions required before launch
 

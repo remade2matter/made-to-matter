@@ -1,0 +1,25 @@
+category,cost,stage_to_price,evidence_needed
+Premises,Rent or venue hire,1,Venue quotes
+Premises,Business rates and utilities,1-2,Premises and local reliefs
+Premises,Fit-out and extraction,1-2,Contractor quotes
+Equipment,Tools and protective equipment,1,Supplier prices
+Equipment,Machinery purchase or lease,1-2,Specification and safety quotes
+Equipment,Servicing and consumables,1,Manufacturer schedules
+People,Core staff,1,Role design and payroll costing
+People,Specialist tutors and visiting makers,1,Tutor agreements
+People,Talks and training days,1-2,Speaker and venue quotes
+People,Safeguarding lead and DBS administration,0-1,Policy and staffing plan
+Making,Class and prototyping materials,1,Pilot actuals
+Making,Tooling and moulds,1,Manufacturer quotes
+Making,Manufacturing,1,Written quotations at batch sizes
+Making,Product safety testing,1,Test-house quotes
+Selling,Online shop and maintenance,1,Platform and developer quotes
+Selling,Payment and platform fees,1,Published rates
+Selling,Shipping and returns,1,Carrier quotes and pilot actuals
+Intellectual property,Trade marks patents and designs,0-1,Attorney advice per right
+Intellectual property,Royalty accounting and audit,1-2,Creator and licensee count
+Compliance,Charity tax trust and financial-promotion advice,0-2,Specialist quotes
+Compliance,Insurance,1,Broker quotes
+Compliance,Accounting and audit,1,Accountant quote
+Child assets,Points records and family statements,1,Cohort size
+Child assets,Investment management and custody,3,Regulated provider quotes

@@ -13,7 +13,7 @@ Children learn real tools, experiment, create and dream the impossible. Selected
 - [Foundation prospectus](PROSPECTUS.md)
 - [Structure and child assets](docs/structure-and-child-assets.md)
 - [Subsidiary business plans](docs/business-plans.md)
-- [Financial model and illustrative projections](docs/financial-model.md)
+- [Cost map — what must be priced, and when](docs/cost-map.md)
 - [Governance and safeguards](docs/governance-and-safeguards.md)
 - [Roadmap, risks and professional gates](docs/roadmap-and-risks.md)
 - [Research sources](docs/sources.md)
