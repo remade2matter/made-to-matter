@@ -67,3 +67,20 @@ Books, exhibitions, film and digital content can widen the audience and create l
 **Costs:** independent trustees, custody, investment management, accounting, tax compliance and family statements. Costs must be capped and published; a small fund can be eaten by administration, which is why the trust is introduced at scale rather than on day one.
 
 **Measures:** assets per vested point, total expense ratio, distribution accuracy, unclaimed balances, investment performance against benchmark after fees.
+
+
+## 6. MindSpark — learning companion
+
+**Purpose:** build essential skills at each learner's own pace through rewarding play, and prepare learners for hands-on Made to Matter workshops.
+
+**Customers:** families, schools, clubs, libraries, adult-learning providers and employers, with charitable access protected by the foundation.
+
+**Offer:** age-banded quest-based tutoring, educator dashboard, workshop-linked challenges, learner portfolio and adult returning-to-learning mode.
+
+**Revenue:** grants for charitable access, school and provider licences, family subscriptions for older learners and adults. No advertising to children.
+
+**Costs:** learning design, safeguarding and privacy review, software, AI model and hosting, content, accessibility, support and evaluation.
+
+**Measures:** voluntary return rate, skills demonstrated in portfolio, independence from AI answers, educator and parent confidence, safeguarding record, cost per active learner.
+
+Full design: [MindSpark](mindspark.md).

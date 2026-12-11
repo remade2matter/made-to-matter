@@ -129,6 +129,14 @@ The Child Future Trust invests for preservation of real value over five to fifte
 
 Compounding is powerful but not magic. £500 a year for ten years is £5,000 paid in; at illustrative net returns of 0%, 3% and 5% it becomes about £5,000, £5,732 and £6,289 before tax, fees and inflation. Values can fall.
 
+## MindSpark — the spark before the fire
+
+**MindSpark** is Made to Matter's learning companion: a purpose-built AI tutor for all ages that builds essential skills at each person's own pace, designed to feel like rewarding play rather than toil. It grows from Andy's original MindSpark concept — *the future needs better thinkers* — and its five skills of critical thinking, creativity, collaboration, communication and problem solving, extended with making and materials, money and ownership, and digital judgement.
+
+MindSpark does not teach young children to use AI. It uses AI in the background to build human skills, asks questions before giving answers, and points every digital quest toward something real that can be made. It prepares a learner to enter a workshop believing their idea might have weight; the workshop proves it; the ownership model makes it last.
+
+Full design: [MindSpark](docs/mindspark.md).
+
 ## Pilot before scale
 
 The viable route is deliberately staged.
@@ -147,6 +155,7 @@ A child leaves Made to Matter with more than a certificate. They leave knowing t
 
 ## Detailed documents
 
+- [MindSpark — learning companion](docs/mindspark.md)
 - [Structure and child assets](docs/structure-and-child-assets.md)
 - [Subsidiary business plans](docs/business-plans.md)
 - [Cost map — what must be priced, and when](docs/cost-map.md)

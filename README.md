@@ -11,6 +11,7 @@ Children learn real tools, experiment, create and dream the impossible. Selected
 ## Read the prospectus
 
 - [Foundation prospectus](PROSPECTUS.md)
+- [MindSpark — learning companion](docs/mindspark.md)
 - [Structure and child assets](docs/structure-and-child-assets.md)
 - [Subsidiary business plans](docs/business-plans.md)
 - [Cost map — what must be priced, and when](docs/cost-map.md)

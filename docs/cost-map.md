@@ -115,7 +115,19 @@ This document replaces financial projections. There is no product, no catalogue 
 | Tracing unclaimed balances | Time passed and data quality | Stage 3 |
 | Independent fairness audit | Group complexity | Stage 2 |
 
-## 9. Income — sources that cannot be priced yet
+## 9. MindSpark digital tutor
+
+| Cost | What drives it | When it can be priced |
+|---|---|---|
+| Learning and quest design | Age modes, skills framework, educator review | Stage 0–1 |
+| Safeguarding, privacy and age-appropriate design review | Children's data, AI interaction, parental controls | Stage 0–1, specialist quotes |
+| Software development and accessibility | Platforms, voice/drawing input, offline needs | Stage 1, developer quotes |
+| AI model, hosting and monitoring | Active learners, session length, safety filtering | Stage 1, provider pricing and pilot usage |
+| Content creation | Stories, challenges, media and translations | Stage 1–2 |
+| Educator training and support | Settings and learner volume | Stage 1–2 |
+| Independent evaluation | Skills outcomes and dependence-versus-independence measures | Stage 2 |
+
+## 10. Income — sources that cannot be priced yet
 
 These are possible income lines, not projections:
 
@@ -125,11 +137,12 @@ These are possible income lines, not projections:
 - product sales, direct and wholesale;
 - intellectual-property licence advances and royalties;
 - books, kits, exhibitions and media;
+- MindSpark school licences and subscriptions;
 - commercial adult or employer workshops.
 
 Each line needs evidence before it enters a model: a signed contract, a tested price, a manufacturing quote, a sell-through rate or a licence term sheet.
 
-## 10. The only honest formulas at this stage
+## 11. The only honest formulas at this stage
 
 **Class break-even places** = total session cost ÷ net fee per place, where total session cost includes tutor, venue, materials, safeguarding, insurance allocation and administration.
 
@@ -139,7 +152,7 @@ Each line needs evidence before it enters a model: a signed contract, a tested p
 
 If product contribution is negative, the product does not launch, however good the story is. If a class cannot break even at a safe tutor ratio, it is grant-funded openly or it does not run.
 
-## 11. Data the pilot must collect
+## 12. Data the pilot must collect
 
 - actual cost per class and per child;
 - tutor ratio needed for safety, not just affordability;
